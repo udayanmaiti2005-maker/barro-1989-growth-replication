@@ -1,0 +1,2 @@
+total_replicated_rows,matched_paper_rows,same_sign_share,mean_abs_coef_diff,residual_corr_file_exists
+231,229,0.9432,0.043411,TRUE

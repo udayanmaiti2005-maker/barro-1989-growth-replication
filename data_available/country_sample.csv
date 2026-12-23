@@ -1,0 +1,99 @@
+table_6_id_published,country_name_as_published,missing_from_76_country_sample_starred,included_in_76_country_sample_calculated,sample_status
+1,Algeria,TRUE,FALSE,published_table_6
+4,Botswana,FALSE,TRUE,published_table_6
+5,Burundi,TRUE,FALSE,published_table_6
+6,Cameroon,FALSE,TRUE,published_table_6
+7,Central African Republic,TRUE,FALSE,published_table_6
+10,Egypt,FALSE,TRUE,published_table_6
+11,Ethiopia,TRUE,FALSE,published_table_6
+12,Gabon,TRUE,FALSE,published_table_6
+14,Ghana,FALSE,TRUE,published_table_6
+16,Ivory Coast,TRUE,FALSE,published_table_6
+17,Kenya,FALSE,TRUE,published_table_6
+19,Liberia,FALSE,TRUE,published_table_6
+20,Madagascar,TRUE,FALSE,published_table_6
+21,Malawi,FALSE,TRUE,published_table_6
+24,Mauritius,FALSE,TRUE,published_table_6
+25,Morocco,FALSE,TRUE,published_table_6
+28,Nigeria,TRUE,FALSE,published_table_6
+29,Rwanda,TRUE,FALSE,published_table_6
+30,Senegal,FALSE,TRUE,published_table_6
+31,Sierra Leone,FALSE,TRUE,published_table_6
+33,South Africa,FALSE,TRUE,published_table_6
+34,Sudan,TRUE,FALSE,published_table_6
+35,Swaziland,FALSE,TRUE,published_table_6
+36,Tanzania,TRUE,FALSE,published_table_6
+37,Togo,TRUE,FALSE,published_table_6
+38,Tunisia,FALSE,TRUE,published_table_6
+39,Uganda,FALSE,TRUE,published_table_6
+40,Zaire,FALSE,TRUE,published_table_6
+41,Zambia,FALSE,TRUE,published_table_6
+42,Zimbabwe,TRUE,FALSE,published_table_6
+43,Bangladesh,TRUE,FALSE,published_table_6
+44,Burma,FALSE,TRUE,published_table_6
+45,Hong Kong,TRUE,FALSE,published_table_6
+46,India,FALSE,TRUE,published_table_6
+47,Iran,FALSE,TRUE,published_table_6
+49,Israel,FALSE,TRUE,published_table_6
+50,Japan,FALSE,TRUE,published_table_6
+51,Jordan,FALSE,TRUE,published_table_6
+52,Korea (South),FALSE,TRUE,published_table_6
+54,Malaysia,FALSE,TRUE,published_table_6
+55,Nepal,TRUE,FALSE,published_table_6
+56,Pakistan,FALSE,TRUE,published_table_6
+57,Philippines,FALSE,TRUE,published_table_6
+59,Singapore,FALSE,TRUE,published_table_6
+60,Sri Lanka,FALSE,TRUE,published_table_6
+62,Taiwan,FALSE,TRUE,published_table_6
+63,Thailand,FALSE,TRUE,published_table_6
+64,Austria,FALSE,TRUE,published_table_6
+65,Belgium,FALSE,TRUE,published_table_6
+66,Cyprus,FALSE,TRUE,published_table_6
+67,Denmark,FALSE,TRUE,published_table_6
+68,Finland,FALSE,TRUE,published_table_6
+69,France,FALSE,TRUE,published_table_6
+70,Germany (West),FALSE,TRUE,published_table_6
+71,Greece,FALSE,TRUE,published_table_6
+72,Iceland,FALSE,TRUE,published_table_6
+73,Ireland,FALSE,TRUE,published_table_6
+74,Italy,FALSE,TRUE,published_table_6
+75,Luxembourg,FALSE,TRUE,published_table_6
+76,Malta,FALSE,TRUE,published_table_6
+77,Netherlands,FALSE,TRUE,published_table_6
+78,Norway,FALSE,TRUE,published_table_6
+79,Portugal,TRUE,FALSE,published_table_6
+80,Spain,FALSE,TRUE,published_table_6
+81,Sweden,FALSE,TRUE,published_table_6
+82,Switzerland,FALSE,TRUE,published_table_6
+83,Turkey,FALSE,TRUE,published_table_6
+84,United Kingdom,FALSE,TRUE,published_table_6
+85,Barbados,FALSE,TRUE,published_table_6
+86,Canada,FALSE,TRUE,published_table_6
+87,Costa Rica,FALSE,TRUE,published_table_6
+88,Dominican Republic,FALSE,TRUE,published_table_6
+89,El Salvador,FALSE,TRUE,published_table_6
+90,Guatemala,FALSE,TRUE,published_table_6
+91,Haiti,TRUE,FALSE,published_table_6
+92,Honduras,TRUE,FALSE,published_table_6
+93,Jamaica,TRUE,FALSE,published_table_6
+94,Mexico,FALSE,TRUE,published_table_6
+95,Nicaragua,FALSE,TRUE,published_table_6
+96,Panama,FALSE,TRUE,published_table_6
+97,Trinidad and Tobago,TRUE,FALSE,published_table_6
+98,United States,FALSE,TRUE,published_table_6
+99,Argentina,FALSE,TRUE,published_table_6
+100,Bolivia,FALSE,TRUE,published_table_6
+101,Brazil,FALSE,TRUE,published_table_6
+102,Chile,FALSE,TRUE,published_table_6
+103,Colombia,FALSE,TRUE,published_table_6
+104,Ecuador,FALSE,TRUE,published_table_6
+105,Guyana,FALSE,TRUE,published_table_6
+106,Paraguay,FALSE,TRUE,published_table_6
+107,Peru,FALSE,TRUE,published_table_6
+109,Uruguay,FALSE,TRUE,published_table_6
+110,Venezuela,FALSE,TRUE,published_table_6
+111,Australia,FALSE,TRUE,published_table_6
+112,Fiji,FALSE,TRUE,published_table_6
+113,New Zealand,FALSE,TRUE,published_table_6
+114,Papua New Guinea,FALSE,TRUE,published_table_6
+118,Indonesia,TRUE,FALSE,published_table_6

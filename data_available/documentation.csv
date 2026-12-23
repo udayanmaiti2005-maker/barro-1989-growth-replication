@@ -1,0 +1,26 @@
+section,item,documentation
+paper,"Robert J. Barro, Economic Growth in a Cross Section of Countries","NBER Working Paper 3120, September 1989"
+source_basis,Primary source,"User-uploaded PDF Group 5(1).pdf, checked against NBER Working Paper 3120 page and PDF."
+scope,All tables,Tables 1-6 transcribed: 29 regressions; Table 5 summary statistics; Table 6 country roster/sample membership.
+not_included,Country-level raw panel,The paper does not publish a country-by-country matrix of all explanatory variables in Tables 1-5. No country-level observations are invented or reconstructed.
+missing_values,Blank CSV fields,A blank field means the paper does not report a value for that cell or it is not applicable. It is not zero.
+published_vs_calculated,Published fields,"Published coefficients, standard errors, sample sizes, R-squared, residual standard deviations, means, standard deviations, variable definitions, country names and country sample stars are tagged as published."
+published_vs_calculated,Calculated fields,"t-statistics, two-sided normal-approximation p-values, and 95% normal-approximation confidence intervals are calculated as coefficient/SE, 2*(1-Phi(abs(t))), and coefficient +/- 1.96*SE."
+inference_caution,Approximate inference,"Calculated p-values/intervals use a standard-normal approximation, not exact finite-sample t critical values. They are not reported by Barro. For weighted regressions 6 and 7, the table notes distinguish the weighting approach."
+significance,Calculated star convention,*** p<0.01; ** p<0.05; * p<0.10; ns otherwise. These are calculated from the normal approximation and are not Barro's printed significance stars.
+standard_errors,Robust standard errors,Barro states that coefficient standard errors are White (1980) heteroskedasticity-consistent except weighted regressions 6 and 7 in Table 1.
+sample,Main sample,98 countries for most specifications; 76-country subsample for private investment and public investment-related regressions. Table 5 includes variable-specific smaller Ns in footnotes.
+units,Growth and ratios,"Rates and GDP ratios are entered as decimal fractions, not percentage points, unless variable units say otherwise."
+GDP_units,GDP60/GDP70/GDP85,"GDP per capita is expressed in thousands of 1980 US dollars; e.g. GDP60=1.92 means $1,920."
+enrollment,Enrollment rates,School enrollment ratios can exceed 1.0 under the paper's numerator/denominator definition.
+country_sample,Table 6 star,A star means the country is missing from the 76-country sample. It does not mean missing from the 98-country sample.
+transcription,OCR / source typography,Original PDF is a scan with OCR artifacts. Variable names are normalized for CSV consistency; published labels are retained in the codebook notes. Values are transcribed from the table images where OCR was ambiguous.
+model_specification,Regressor presence,"Absence of a variable row for a regression means the variable is not included in that regression, not that its coefficient equals zero."
+table_5,Summary statistics,"Table 5 has 98-country and 76-country columns. Some variables have fewer observations; original footnotes identify 95/74, 97/75, 97/76 and 88/69 observations."
+data_sources,Data source statement,"Barro says GDP data are from Summers and Heston (1988); other variables are from the United Nations, World Bank, Banks (1979), and other sources. Table-specific variable source details are not fully enumerated in the paper."
+table_3,Private investment sample,Paper states public investment values were available only for 1970-85 and 76 countries; private investment ratio is constructed by subtracting estimated public investment ratio from total investment ratio.
+citation,Official bibliographic record,"NBER Working Paper 3120, DOI 10.3386/w3120, issue date September 1989."
+table_1_note,Numbering/layout discrepancy,"Table 1 visibly places the 55-observation GDP60>1 restricted sample in column (5), while the prose footnote appears to call the restricted sample regression 6 and describes weighting for regressions 7 and 8. The CSV records N=55 in displayed column (5); the weighting labels follow the displayed table row (column 6 sqrt(GDP60), column 7 sqrt(POP)). This discrepancy is preserved rather than silently reconciled."
+figures,Figures 1-9,"All nine scatterplots in the paper are catalogued in figures_register.csv and figure_statistics.csv, including axis variables, plot type, sample size, reported correlations, regression references and source PDF pages."
+figures,Underlying plotted observations,"The paper prints scatterplot images but does not publish the country-level x-y coordinates underlying each plotted point. The CSV therefore records reported correlations and plot metadata, not invented point coordinates."
+figures,Partial versus simple association,"Figures 2, 3 and 9 are partial-association plots. Their plotted residualized variables must not be confused with simple bivariate scatterplots or with regression coefficients."

@@ -1,0 +1,4 @@
+pair,n_pairs,rep_corr,paper_corr
+T1_(1) vs T3_(22) [GR6085 vs i_y],95,0.406,0.32
+T1_(1) vs T2_(15) [GR6085 vs FERTNET],89,-0.2793,-0.26
+T1_(1) vs T3_(20) [GR6085 vs i_priv_y (76)],71,0.5007,0.4

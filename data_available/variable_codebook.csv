@@ -1,0 +1,36 @@
+variable,published_definition,measurement_concept,unit_or_scale,notes
+GR6085,"Growth rate of real per-capita GDP, 1960-1985",annual rate,0-1 ratio,Dependent variable in growth regressions; paper OCR occasionally reads CR6085.
+GR7085,"Growth rate of real per-capita GDP, 1970-1985",annual rate,0-1 ratio,Dependent variable in selected growth regressions.
+GDP60,"1960 value of real per-capita GDP, 1980 base-year prices",thousand 1980 US dollars,"$1,000 units","GDP6O in original typography; coefficient interpretation is per $1,000."
+GDP70,"1970 value of real per-capita GDP, 1980 base-year prices",thousand 1980 US dollars,"$1,000 units",Included in Table 1 regression 4.
+GDP85,"1985 value of real per-capita GDP, 1980 base-year prices",thousand 1980 US dollars,"$1,000 units",Descriptive statistics only.
+GDP60SQ,Square of GDP60,squared thousand-dollar units,"(1,000 US dollars)^2",Quadratic term.
+i_y,"Average ratio of real domestic investment (private plus public) to real GDP, 1960-1985",ratio,0-1 ratio,Table 5 also reports i/y (1970-85).
+i_y_7085,"Average ratio of real domestic investment (private plus public) to real GDP, 1970-1985",ratio,0-1 ratio,Table 4 regression 27.
+ipriv_y,"Average ratio of real private domestic investment to real GDP, 1970-1985",ratio,0-1 ratio,76-country sample.
+gpub_y,"Average ratio of real public domestic investment to real GDP, 1970-1985",ratio,0-1 ratio,g'/y in original paper.
+gpub_i,"Average ratio of real public domestic investment to total real domestic investment, 1970-1985",ratio,0-1 ratio,g'/i in original paper.
+gC_y,"Average ratio of real government consumption, excluding defense and education, to real GDP, 1970-1985",ratio,0-1 ratio,Government consumption.
+FERT,"Total fertility rate, average of 1965 and 1985",children per woman,children,
+MORTO4,"Mortality rate for ages 0 through 4, average of 1965 and 1985",rate,0-1 ratio,
+FERTNET,FERT × (1 − MORTO4),children per woman surviving beyond age four,children,
+GPOP6085,"Population growth rate, 1960-1985",annual rate,0-1 ratio,
+POP,"Population, geometric average of 1960 and 1985",millions of persons,million,
+SEC50,"Secondary-school enrollment rate, 1950",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+SEC60,"Secondary-school enrollment rate, 1960",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+SEC85,"Secondary-school enrollment rate, 1985",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+PRIM50,"Primary-school enrollment rate, 1950",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+PRIM60,"Primary-school enrollment rate, 1960",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+PRIM85,"Primary-school enrollment rate, 1985",rate,0-1 ratio,Can exceed 1.0 by the paper's definition.
+STTEAPRI,"Student-teacher ratio in primary schools, 1960",students per teacher,count ratio,
+STTEASEC,"Student-teacher ratio in secondary schools, 1960",students per teacher,count ratio,
+LIT60,"Adult literacy rate, 1960",rate,0-1 ratio,
+REV,"Number of revolutions and coups per year, 1960-1985 or relevant subsample",events per year,count rate,
+ASSASS,"Number of political assassinations per million population per year, 1960-1985 or relevant subsample",assassinations per million per year,count rate,
+SOC,Dummy for socialist economic system,binary indicator,0/1,
+MIXED,Dummy for mixed free-enterprise/socialist economic system,binary indicator,0/1,
+PPPI60,1960 PPP value for investment deflator (US=1.0),index,US=1.0,
+PPI60DEV,Magnitude of deviation of PPPI60 from sample mean,absolute deviation,index units,PPI6ODEV in original table; not signed deviation.
+PPPY60,1960 PPP value for GDP deflator (US=1.0),index,US=1.0,
+AFRICA,Dummy for sub-Saharan Africa,binary indicator,0/1,
+LAT_AMER,Dummy for Latin America,binary indicator,0/1,"South and Central America, including Mexico."

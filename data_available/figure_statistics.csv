@@ -1,0 +1,10 @@
+figure_number,published_caption,reported_correlation,correlation_status,reported_slope_or_composite,sample_size,source_pdf_page,raw_country_point_coordinates_published,extraction_note
+1,GR6085 versus GDP60,0.09,published_in_text,,98,39,no,Scatterplot reproduced from paper; exact underlying country coordinates are not tabulated.
+2,Partial association between GR6085 and GDP60,-0.74,published_in_text,GDP60 coefficient = -0.0075; SE = 0.0012,98,40,no,Partial plot; y-axis is growth net of fitted values from regressors other than GDP60.
+3,Partial association between GR6085 and School Enrollment Rates (Regression 1),0.73,published_in_text,Human-capital composite = 0.0305*SEC60 + 0.0250*PRIM60,98,41,no,Composite uses coefficients from Table 1 regression 1.
+4,GR6085 versus School Enrollment Rates,0.43,published_in_text,Human-capital composite = 0.0305*SEC60 + 0.0250*PRIM60,98,42,no,Uses the same human-capital proxy defined for Figure 3.
+5,FERTNET versus GDP60,-0.74,published_in_text,,98,43,no,Simple correlation explicitly reported in the discussion of Table 2.
+6,FERTNET versus School Enrollment Rates,-0.87,published_in_text,Human-capital composite = 3.01*SEC60 + 1.56*PRIM60,98,44,no,Composite uses absolute values of the negative school-enrollment coefficients in Table 2 regression 15.
+7,Ratio of Private Investment to GDP versus GDP60,0.42,published_in_text,,76,45,no,The 76-country sample is used because public-investment data were available only for this subset.
+8,Ratio of Private Investment to GDP versus School Enrollment Rates,0.64,published_in_text,Human-capital composite = 0.131*SEC60 + 0.079*PRIM60,76,46,no,Composite uses coefficients from Table 3 regression 20.
+9,Partial Association between GR6085 and gC/y (Regression 1),,not_reported_as_numeric_in_text,gC/y coefficient = -0.119; SE = 0.028,98,47,no,Partial plot. Do not treat the regression coefficient as a simple correlation.

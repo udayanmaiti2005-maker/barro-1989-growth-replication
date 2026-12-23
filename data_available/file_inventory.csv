@@ -1,0 +1,8 @@
+file,rows,contents
+regression_coefficients.csv,269,Long-form coefficients and standard errors for all transcribed regressors in 29 models; includes clearly tagged calculated inference columns.
+regression_models.csv,29,"One row per regression: dependent variable, N, R-squared, residual SD, weighting and notes."
+descriptive_statistics.csv,33,Table 5 means and standard deviations for 98- and 76-country samples; unavailable cells blank.
+variable_codebook.csv,35,"Definitions, units, and interpretation notes for every variable used/reported."
+country_sample.csv,98,"Table 6 country list, published ID, and membership in 76-country sample."
+documentation.csv,21,"Extraction protocol, provenance, missing-value rules, and calculated-vs-published distinctions."
+MASTER_regression_panel.csv,269,Convenience copy of regression_coefficients.csv.
